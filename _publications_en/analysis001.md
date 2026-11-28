@@ -8,6 +8,7 @@ authors: "Viktor Chagas"
 type: "Report"
 venue: "DDoSLab — coLAB/UFF"
 doi: "10.56465/colab.2026.001"
+translation: "/publicacoes/conjuntura001/"
 ---
 
 Abstract.

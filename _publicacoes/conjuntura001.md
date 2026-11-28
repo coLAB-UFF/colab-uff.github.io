@@ -8,6 +8,7 @@ authors: "Viktor Chagas"
 type: "Relatório"
 venue: "DDoSLab — coLAB/UFF"
 doi: "10.56465/colab.2026.001"
+translation: "/en/publications/analysis001/"
 ---
 
 Resumo do relatório.

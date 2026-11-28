@@ -50,3 +50,5 @@
     {%- endfor -%}
   {%- endif -%}
 {%- endif -%}
+{%- comment -%} "translation" no front matter: usado quando os arquivos PT e EN têm nomes diferentes. {%- endcomment -%}
+{%- if page.translation -%}{%- assign alt_url = page.translation -%}{%- endif -%}
