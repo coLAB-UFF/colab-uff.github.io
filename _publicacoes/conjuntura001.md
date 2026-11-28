@@ -21,7 +21,6 @@ Principais achados:
 
 - **Detecção de comunidades**: Nota-se uma predominância (32,7%) de imagens que indicam reações fortemente polarizadas aos resultados, sugerindo efeitos negativos no caso de eleição de Lula ou de Flávio Bolsonaro e críticas a agendas morais (ataques ao feminismo ou aos direitos LGBTQIA+, manifestações contrárias à impunidade e à corrupção etc.).
 - **Análise de sentimentos**: as 11 mil imagens meméticas da apuração podem expressar um clima afetivo. A análise de sentimentos dos memes circulados durante a apuração das eleições 2026 sugere predominância de imagens que evocam confiança ou desconfiança (32,2%).
-- **Análise qualitativa**: o meme "O Que Está Acontecendo" reflete a surpresa com o desempenho do PL nas urnas. Parte da esquerda ainda procurava atrelar Flávio Bolsonaro ao assassinato de Marielle Franco, na expectativa de abrir a campanha negativa no segundo turno.
 
 🔗 Leia o relatório completo: [doi.org/10.56465/colab.2026.001](https://doi.org/10.56465/colab.2026.001)
 

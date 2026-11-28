@@ -21,7 +21,6 @@ Main findings:
 
 - **Community detection**: there is a predominance (32.7%) of images indicating strongly polarized reactions to the results, suggesting negative effects in the event of the election of either Lula or Flávio Bolsonaro, and criticism of moral agendas (attacks on feminism or LGBTQIA+ rights, demonstrations against impunity and corruption, etc.).
 - **Sentiment analysis**: the 11,000 memetic images from the vote count may express an affective climate. Sentiment analysis of the memes circulated during the 2026 vote count suggests a predominance of images evoking trust or distrust (32.2%).
-- **Qualitative analysis**: the "What Is Happening" meme reflects surprise at the performance of the PL (Liberal Party) at the polls. Part of the left was also still trying to link Flávio Bolsonaro to the assassination of Marielle Franco, hoping to open the negative campaign in the runoff.
 
 🔗 Read the full report (in Portuguese): [doi.org/10.56465/colab.2026.001](https://doi.org/10.56465/colab.2026.001)
 
